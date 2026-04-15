@@ -1,0 +1,6 @@
+ID;email;phoneNumber;companyName;address_ID;product_ID
+3190c18b-9f2d-47c9-ac85-b82f023619a2;contact1@business.com;1234567890;Tech Solutions;3190c18b-9f2d-47c9-ac85-b82f023619a2;3190c18b-9f2d-47c9-ac85-b82f023619a2
+f7367dc2-8a3a-4d77-8028-856fcd8fe102;contact2@business.com;1234567891;Design Studio;f7367dc2-8a3a-4d77-8028-856fcd8fe102;f7367dc2-8a3a-4d77-8028-856fcd8fe102
+0f789c77-bc39-4635-8b81-01f6c0f34254;contact3@business.com;1234567892;Marketing Agency;0f789c77-bc39-4635-8b81-01f6c0f34254;0f789c77-bc39-4635-8b81-01f6c0f34254
+0e60f8b7-6944-48bd-8b12-47c99211ca34;contact4@business.com;1234567893;Consulting Group;0e60f8b7-6944-48bd-8b12-47c99211ca34;0e60f8b7-6944-48bd-8b12-47c99211ca34
+097abba0-fd5d-43c7-a6b2-7518f9043756;contact5@business.com;1234567894;Construction Co;097abba0-fd5d-43c7-a6b2-7518f9043756;097abba0-fd5d-43c7-a6b2-7518f9043756

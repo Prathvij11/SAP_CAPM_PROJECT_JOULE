@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/JourneyRunner","demo/myemployee/test/integration/pages/EmployeeList","demo/myemployee/test/integration/pages/EmployeeObjectPage"],function(e,t,o){"use strict";var m=new e({launchUrl:sap.ui.require.toUrl("demo/myemployee")+"/test/flpSandbox.html#demomyemployee-tile",pages:{onTheEmployeeList:t,onTheEmployeeObjectPage:o},async:true});return m});
+//# sourceMappingURL=JourneyRunner.js.map
